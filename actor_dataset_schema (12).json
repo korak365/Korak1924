@@ -1,0 +1,56 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["location", "neighborhoodsAnalyzed", "avgOccupancy", "avgDailyRate", "scanDate"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "location": { "label": "Location", "format": "text" },
+                    "neighborhoodsAnalyzed": { "label": "Neighborhoods", "format": "number" },
+                    "avgOccupancy": { "label": "Avg Occupancy %", "format": "number" },
+                    "avgDailyRate": { "label": "Avg ADR", "format": "text" },
+                    "scanDate": { "label": "Scan Date", "format": "date" }
+                }
+            }
+        },
+        "heatmap": {
+            "title": "Neighborhood Heatmap",
+            "transformation": {
+                "fields": ["location", "neighborhood", "avgOccupancy", "avgDailyRate", "estimatedYield", "listingsCount"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "location": { "label": "Location", "format": "text" },
+                    "neighborhood": { "label": "Neighborhood", "format": "text" },
+                    "avgOccupancy": { "label": "Avg Occupancy %", "format": "number" },
+                    "avgDailyRate": { "label": "Avg ADR", "format": "text" },
+                    "estimatedYield": { "label": "Estimated Yield %", "format": "number" },
+                    "listingsCount": { "label": "Listings Count", "format": "number" }
+                }
+            }
+        },
+        "topNeighborhoods": {
+            "title": "Top Neighborhoods",
+            "transformation": {
+                "fields": ["location", "neighborhood", "estimatedYield", "avgOccupancy", "avgDailyRate", "listingsCount"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "location": { "label": "Location", "format": "text" },
+                    "neighborhood": { "label": "Neighborhood", "format": "text" },
+                    "estimatedYield": { "label": "Estimated Yield %", "format": "number" },
+                    "avgOccupancy": { "label": "Avg Occupancy %", "format": "number" },
+                    "avgDailyRate": { "label": "Avg ADR", "format": "text" },
+                    "listingsCount": { "label": "Listings Count", "format": "number" }
+                }
+            }
+        }
+    }
+}

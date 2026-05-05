@@ -1,0 +1,60 @@
+{
+    "title": "Input schema of the Airbnb Secret Neighborhood Heatmap Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Search or listing pages to start scraping (Airbnb city/search pages).",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://www.airbnb.com/s/Seattle--WA--United-States/homes"
+                }
+            ]
+        },
+        "locations": {
+            "title": "Locations",
+            "type": "array",
+            "description": "Cities or neighborhoods to analyze.",
+            "prefill": ["Seattle, WA", "Austin, TX", "Nashville, TN"]
+        },
+        "dateRange": {
+            "title": "Date Range (start,end)",
+            "type": "array",
+            "description": "Date range to estimate occupancy (YYYY-MM-DD).",
+            "prefill": ["2026-06-01", "2026-06-30"]
+        },
+        "minNights": {
+            "title": "Minimum Nights",
+            "type": "integer",
+            "description": "Minimum nights filter for listings.",
+            "default": 1
+        },
+        "maxResultsPerLocation": {
+            "title": "Max Results per Location",
+            "type": "integer",
+            "description": "Max number of listings to fetch per location.",
+            "default": 200
+        },
+        "occupancyThreshold": {
+            "title": "Occupancy Threshold (%)",
+            "type": "integer",
+            "description": "Highlight neighborhoods with average occupancy above this percent.",
+            "default": 60
+        },
+        "minReviews": {
+            "title": "Minimum Review Count",
+            "type": "integer",
+            "description": "Ignore listings with fewer than this many total reviews.",
+            "default": 5
+        },
+        "usePlaywright": {
+            "title": "Use Playwright (for JS-heavy pages)",
+            "type": "boolean",
+            "description": "Set true to use a browser crawler instead of Cheerio.",
+            "default": false
+        }
+    }
+}

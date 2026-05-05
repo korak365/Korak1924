@@ -1,0 +1,21 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output schema of the Airbnb Secret Neighborhood Heatmap Scraper",
+    "properties": {
+        "overview": {
+            "type": "string",
+            "title": "Overview",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "heatmap": {
+            "type": "string",
+            "title": "Neighborhood Heatmap",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=heatmap"
+        },
+        "topNeighborhoods": {
+            "type": "string",
+            "title": "Top Neighborhoods",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=topNeighborhoods"
+        }
+    }
+}
